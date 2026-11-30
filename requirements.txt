@@ -1,0 +1,11 @@
+streamlit==1.65.0
+python-dotenv==1.2.4
+google-genai==2.28.0
+transformers
+accelerate
+safetensors
+faster-whisper==1.2.1
+av==18.1.0
+torch==2.15.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.0
